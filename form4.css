@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-image: url("sail.png");
+    background-repeat: no-repeat;
+    background-position: left;
+    color: aliceblue;
+}
+
+
+#userForm{
+    width: 45%;
+    background-color: #6a6a6c06;
+}
+
+.wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+fieldset {
+    width: 100%;
+    margin: 0;
+    border: 1px solid rgba(1, 0, 0, 0.938);
+    border-radius: 16px;
+    padding: 22px;
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+legend h3 {
+    margin: 0;
+    color: #f7f7ff;
+    font-size: 30px;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    background-color: rgba(58, 57, 58, 0.377);
+    color: #fff;
+    margin-bottom: 16px;
+}
+
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#description {
+    background-color: rgba(144, 143, 145, 0.073);
+    color: rgb(251, 251, 247);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+   
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #0384edd2;
+    color: #080808;
+    border-radius: 10px;
+    cursor: pointer;
+   
+}
+
+input[type="submit"]:hover {
+    background-color: #5df317c1;
+   
+}
+
+button[type="submit"]{
+    width: 20%;
+    padding: 12px;
+    background-color: #70ed03be;
+    color: #080808;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.mydesc {
+    display: block;
+    margin-bottom: 10px;
+}
